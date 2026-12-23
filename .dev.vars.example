@@ -1,0 +1,7 @@
+# Copy to .dev.vars for `npm run dev`; never commit .dev.vars.
+EVENT_SIGNING_SECRET=
+PLUGGIE_API_URL=https://api.example.com
+PLUGGIE_MANAGEMENT_TOKEN=
+PLUGGIE_APP_ID=
+PLUGGIE_ENVIRONMENT=dev
+PLUGIN_URL=https://pluggie-plugin-reviews.example.workers.dev

@@ -1,0 +1,33 @@
+{
+  "name": "pluggie-plugin-cloudflare-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Pluggie plugin as a Cloudflare Worker with D1: the reviews sample.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "tsc --noEmit && wrangler deploy --dry-run --outdir dist",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:migrate:local": "wrangler d1 migrations apply DB --local",
+    "db:migrate:remote": "wrangler d1 migrations apply DB --remote",
+    "install-plugin": "tsx scripts/install.ts",
+    "check": "bash scripts/check.sh"
+  },
+  "dependencies": {
+    "hono": "^4.13.16",
+    "jose": "^6.2.12",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.0.0"
+  }
+}

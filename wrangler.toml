@@ -1,0 +1,17 @@
+# Placeholders only. Secrets never go here: `wrangler secret put EVENT_SIGNING_SECRET`
+# (locally, put them in .dev.vars, which is gitignored).
+name = "pluggie-plugin-reviews"
+main = "src/worker.ts"
+compatibility_date = "2025-06-01"
+
+[vars]
+# The gateway's public keys for external verifiers.
+KERNEL_JWKS_URL = "https://api.example.com/.well-known/pluggie-external-jwks.json"
+EXTERNAL_AUDIENCE = "pluggie-ext-plugin:reviews"
+REVIEWS_MODERATION = "on"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pluggie-plugin-reviews"
+database_id = "REPLACE_WITH_ID_FROM_wrangler_d1_create"
+migrations_dir = "migrations"

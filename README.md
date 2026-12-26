@@ -1,6 +1,6 @@
 # Pluggie plugin kit: Cloudflare Worker
 
-The same Pluggie plugin as [`../plugin-container`](../plugin-container), as a Cloudflare Worker with D1 for data: the **reviews** sample. Same manifest, same endpoints (`/.well-known/pluggie-plugin`, `POST /ops/<name>`, `POST /events`, `GET /admin/moderation`, `/healthz`), same wire checks (EdDSA context against the gateway's JWKS, HMAC on events). `src/plugin/` is byte-identical in both kits; only the storage (`src/d1/`) and the entry (`src/worker.ts`) differ.
+The same Pluggie plugin as [`starter-plugin-container`](https://github.com/pluggie-app/starter-plugin-container), as a Cloudflare Worker with D1 for data: the **reviews** sample. Same manifest, same endpoints (`/.well-known/pluggie-plugin`, `POST /ops/<name>`, `POST /events`, `GET /admin/moderation`, `/healthz`), same wire checks (EdDSA context against the gateway's JWKS, HMAC on events). `src/plugin/` is byte-identical in both kits; only the storage (`src/d1/`) and the entry (`src/worker.ts`) differ.
 
 It never imports Pluggie code.
 
@@ -54,3 +54,7 @@ npm test            # unit tests, and the Worker handler against an in-memory D1
 npm run build       # typecheck and a wrangler dry run (no deploy)
 npm run check       # npm ci, test, build
 ```
+
+## License
+
+MIT

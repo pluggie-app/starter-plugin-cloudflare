@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "A Pluggie plugin as a Cloudflare Worker with D1: the reviews sample.",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22"
